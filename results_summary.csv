@@ -1,0 +1,2 @@
+model,target,train_years,test_years,train_n,test_n,cv_mean,cv_std,train_accuracy,test_accuracy,test_f1,test_roc_auc,test_balanced_accuracy,train_test_gap,threshold,accuracy_90_reached
+RandomForest depth6 lag2 pair,"high flow, days above train median 485.79 thousand",2014-2022,2023-2025,648,213,0.9042,0.0306,0.9444,0.939,0.9412,0.9834,0.9387,0.0055,485.79,True
