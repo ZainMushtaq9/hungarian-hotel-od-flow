@@ -50,3 +50,9 @@ Random forest, 500 trees, max depth 6, min samples per leaf 5 (depth and leaf li
 ## Reproduce
 
 Run the notebook from this folder with the project Python environment (`~/workspace/venv_nb/bin/python`). Random state 7 throughout.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
